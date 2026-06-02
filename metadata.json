@@ -1,0 +1,59 @@
+{
+  "siteId": "northwest-noodle-journey",
+  "generatedAt": "2026-06-02T15:38:15.911173",
+  "categories": [
+    "beginner-northwest-noodle-journey",
+    "advanced-northwest-noodle-journey",
+    "tips-northwest-noodle-journey",
+    "history-northwest-noodle-journey",
+    "trending-northwest-noodle-journey",
+    "tutorials-northwest-noodle-journey"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-northwest-noodle-journey",
+      "category_name": "Beginner Northwest Noodle Journey"
+    },
+    {
+      "category_slug": "advanced-northwest-noodle-journey",
+      "category_name": "Advanced Northwest Noodle Journey"
+    },
+    {
+      "category_slug": "tips-northwest-noodle-journey",
+      "category_name": "Northwest Noodle Journey Tips"
+    },
+    {
+      "category_slug": "history-northwest-noodle-journey",
+      "category_name": "Northwest Noodle Journey History"
+    },
+    {
+      "category_slug": "trending-northwest-noodle-journey",
+      "category_name": "Trending Northwest Noodle Journey"
+    },
+    {
+      "category_slug": "tutorials-northwest-noodle-journey",
+      "category_name": "Northwest Noodle Journey Tutorials"
+    }
+  ],
+  "articleCount": 60,
+  "design": {
+    "site_id": "northwest-noodle-journey",
+    "color_scheme": {
+      "name": "Purple Dream",
+      "primary": "#6b21a8",
+      "secondary": "#a855f7",
+      "accent": "#d8b4fe",
+      "background": "#faf5ff",
+      "text": "#581c87",
+      "light": "#f3e8ff"
+    },
+    "font": {
+      "family": "'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+      "heading": "'Segoe UI'",
+      "body": "Roboto"
+    },
+    "layout": "sidebar",
+    "site_title": "Northwest Noodle Journey Central",
+    "articles_per_row": 3
+  }
+}

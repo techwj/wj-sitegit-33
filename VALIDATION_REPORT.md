@@ -1,0 +1,88 @@
+# Validation Report - northwest-noodle-journey
+
+Generated: 2026-06-02T15:38:15.910959
+
+## Passed
+
+- ✓ Required file exists: privacy.html
+- ✓ Required file exists: cookie-policy.html
+- ✓ Required file exists: terms.html
+- ✓ Required file exists: ad-policy.html
+- ✓ Required file exists: contact.html
+- ✓ Required file exists: about.html
+- ✓ Required file exists: dmca.html
+- ✓ Required file exists: accessibility.html
+- ✓ Suggested file exists: data-request.html
+- ✓ Suggested file exists: do-not-sell.html
+- ✓ Suggested file exists: third-party-disclosure.html
+- ✓ Suggested file exists: disclaimer.html
+- ✓ Suggested file exists: external-link-policy.html
+- ✓ Suggested file exists: content-policy.html
+- ✓ Suggested file exists: security-policy.html
+- ✓ Suggested file exists: children-privacy.html
+- ✓ Suggested file exists: refund-policy.html
+- ✓ Suggested file exists: faq.html
+- ✓ Suggested file exists: press-kit.html
+- ✓ Suggested file exists: feedback.html
+- ✓ Suggested file exists: code-of-conduct.html
+- ✓ Article word count OK: The Ultimate Guide to Beginner Northwest Noodle Journey
+- ✓ Article word count OK: Beginner Northwest Noodle Journey: Everything You Need to Know
+- ✓ Article word count OK: Understanding Beginner Northwest Noodle Journey
+- ✓ Article word count OK: Beginner Northwest Noodle Journey Tips and Best Practices
+- ✓ Article word count OK: The History of Beginner Northwest Noodle Journey
+- ✓ Article word count OK: Beginner Northwest Noodle Journey in 2026: Current Trends
+- ✓ Article word count OK: Future of Beginner Northwest Noodle Journey
+- ✓ Article word count OK: Common Mistakes in Beginner Northwest Noodle Journey
+- ✓ Article word count OK: Beginner Northwest Noodle Journey for Beginners
+- ✓ Article word count OK: Advanced Beginner Northwest Noodle Journey Techniques
+- ✓ Article word count OK: The Ultimate Guide to Advanced Northwest Noodle Journey
+- ✓ Article word count OK: Advanced Northwest Noodle Journey: Everything You Need to Know
+- ✓ Article word count OK: Understanding Advanced Northwest Noodle Journey
+- ✓ Article word count OK: Advanced Northwest Noodle Journey Tips and Best Practices
+- ✓ Article word count OK: The History of Advanced Northwest Noodle Journey
+- ✓ Article word count OK: Advanced Northwest Noodle Journey in 2026: Current Trends
+- ✓ Article word count OK: Future of Advanced Northwest Noodle Journey
+- ✓ Article word count OK: Common Mistakes in Advanced Northwest Noodle Journey
+- ✓ Article word count OK: Advanced Northwest Noodle Journey for Beginners
+- ✓ Article word count OK: Advanced Advanced Northwest Noodle Journey Techniques
+- ✓ Article word count OK: The Ultimate Guide to Northwest Noodle Journey Tips
+- ✓ Article word count OK: Northwest Noodle Journey Tips: Everything You Need to Know
+- ✓ Article word count OK: Understanding Northwest Noodle Journey Tips
+- ✓ Article word count OK: Northwest Noodle Journey Tips Tips and Best Practices
+- ✓ Article word count OK: The History of Northwest Noodle Journey Tips
+- ✓ Article word count OK: Northwest Noodle Journey Tips in 2026: Current Trends
+- ✓ Article word count OK: Future of Northwest Noodle Journey Tips
+- ✓ Article word count OK: Common Mistakes in Northwest Noodle Journey Tips
+- ✓ Article word count OK: Northwest Noodle Journey Tips for Beginners
+- ✓ Article word count OK: Advanced Northwest Noodle Journey Tips Techniques
+- ✓ Article word count OK: The Ultimate Guide to Northwest Noodle Journey History
+- ✓ Article word count OK: Northwest Noodle Journey History: Everything You Need to Know
+- ✓ Article word count OK: Understanding Northwest Noodle Journey History
+- ✓ Article word count OK: Northwest Noodle Journey History Tips and Best Practices
+- ✓ Article word count OK: The History of Northwest Noodle Journey History
+- ✓ Article word count OK: Northwest Noodle Journey History in 2026: Current Trends
+- ✓ Article word count OK: Future of Northwest Noodle Journey History
+- ✓ Article word count OK: Common Mistakes in Northwest Noodle Journey History
+- ✓ Article word count OK: Northwest Noodle Journey History for Beginners
+- ✓ Article word count OK: Advanced Northwest Noodle Journey History Techniques
+- ✓ Article word count OK: The Ultimate Guide to Trending Northwest Noodle Journey
+- ✓ Article word count OK: Trending Northwest Noodle Journey: Everything You Need to Know
+- ✓ Article word count OK: Understanding Trending Northwest Noodle Journey
+- ✓ Article word count OK: Trending Northwest Noodle Journey Tips and Best Practices
+- ✓ Article word count OK: The History of Trending Northwest Noodle Journey
+- ✓ Article word count OK: Trending Northwest Noodle Journey in 2026: Current Trends
+- ✓ Article word count OK: Future of Trending Northwest Noodle Journey
+- ✓ Article word count OK: Common Mistakes in Trending Northwest Noodle Journey
+- ✓ Article word count OK: Trending Northwest Noodle Journey for Beginners
+- ✓ Article word count OK: Advanced Trending Northwest Noodle Journey Techniques
+- ✓ Article word count OK: The Ultimate Guide to Northwest Noodle Journey Tutorials
+- ✓ Article word count OK: Northwest Noodle Journey Tutorials: Everything You Need to Know
+- ✓ Article word count OK: Understanding Northwest Noodle Journey Tutorials
+- ✓ Article word count OK: Northwest Noodle Journey Tutorials Tips and Best Practices
+- ✓ Article word count OK: The History of Northwest Noodle Journey Tutorials
+- ✓ Article word count OK: Northwest Noodle Journey Tutorials in 2026: Current Trends
+- ✓ Article word count OK: Future of Northwest Noodle Journey Tutorials
+- ✓ Article word count OK: Common Mistakes in Northwest Noodle Journey Tutorials
+- ✓ Article word count OK: Northwest Noodle Journey Tutorials for Beginners
+- ✓ Article word count OK: Advanced Northwest Noodle Journey Tutorials Techniques
+- ✓ Ad configuration validated
